@@ -1,5 +1,7 @@
 # 上分黄历：游戏娱乐黄历
 
+**简体中文** | [English](README.en.md)
+
 [![CI](https://github.com/lv5accelerator-xy/ranked-almanac/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/lv5accelerator-xy/ranked-almanac/actions/workflows/ci.yml)
 
 基于干支、五行、十二时辰与基础命宫意象制作的游戏娱乐黄历：看今天哪个时辰更适合排位、ARAM 还是 TFT。纯前端，数据只保存在浏览器 localStorage，无服务器、无账号。
